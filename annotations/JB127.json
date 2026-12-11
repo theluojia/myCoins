@@ -1,0 +1,120 @@
+{
+  "id": "JB127",
+  "version": 1,
+  "faces": {
+    "f": {
+      "image": "coins/img/JB127_f.webp",
+      "items": [
+        {
+          "quote": "彩色生肖羊形象",
+          "label": "彩色生肖羊形象",
+          "regions": [
+            {
+              "type": "ellipse",
+              "cx": 0.6195,
+              "cy": 0.4867,
+              "rx": 0.2972,
+              "ry": 0.2954
+            }
+          ]
+        },
+        {
+          "quote": "“福”字",
+          "label": "“福”字",
+          "regions": [
+            {
+              "type": "ellipse",
+              "cx": 0.2793,
+              "cy": 0.2905,
+              "rx": 0.1756,
+              "ry": 0.1871
+            }
+          ]
+        },
+        {
+          "quote": "祥云图案",
+          "label": "祥云图案",
+          "regions": [
+            {
+              "type": "ellipse",
+              "cx": 0.5715,
+              "cy": 0.8193,
+              "rx": 0.3422,
+              "ry": 0.1365
+            }
+          ]
+        },
+        {
+          "quote": "“丁未”",
+          "label": "“丁未”",
+          "regions": [
+            {
+              "type": "rect",
+              "x": 0.4167,
+              "y": 0.0877,
+              "width": 0.1822,
+              "height": 0.0937
+            }
+          ]
+        },
+        {
+          "quote": "面额“10元”",
+          "label": "面额“10元”",
+          "regions": [
+            {
+              "type": "rect",
+              "x": 0.0846,
+              "y": 0.5315,
+              "width": 0.2239,
+              "height": 0.1412
+            }
+          ]
+        }
+      ]
+    },
+    "b": {
+      "image": "coins/img/JB127_b.webp",
+      "items": [
+        {
+          "quote": "中华人民共和国国徽",
+          "label": "中华人民共和国国徽",
+          "regions": [
+            {
+              "type": "ellipse",
+              "cx": 0.5027,
+              "cy": 0.5317,
+              "rx": 0.3343,
+              "ry": 0.3578
+            }
+          ]
+        },
+        {
+          "quote": "国名",
+          "label": "国名",
+          "regions": [
+            {
+              "type": "rect",
+              "x": 0.0764,
+              "y": 0.06,
+              "width": 0.8525,
+              "height": 0.406
+            }
+          ]
+        },
+        {
+          "quote": "年号",
+          "label": "年号",
+          "regions": [
+            {
+              "type": "rect",
+              "x": 0.3565,
+              "y": 0.8432,
+              "width": 0.28,
+              "height": 0.11
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

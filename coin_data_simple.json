@@ -1339,5 +1339,23 @@
     "denomination": "5元",
     "size": "30mm",
     "metal": "黄铜合金"
+  },
+  {
+    "id": "JB127",
+    "name": "2027年贺岁（丁未）",
+    "year": 2027,
+    "issuance": 10000,
+    "denomination": "10元",
+    "size": "28mm",
+    "metal": "复合铜合金"
+  },
+  {
+    "id": "JC10",
+    "name": "2027年贺岁（钞）",
+    "year": 2027,
+    "issuance": 10000,
+    "denomination": "20元",
+    "size": "145mm×70mm",
+    "metal": "塑料钞"
   }
 ]

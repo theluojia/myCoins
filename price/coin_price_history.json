@@ -4,7 +4,7 @@
     "description": "为纪念币网站提供每枚币的当前参考价与历史快照；面值占位与市场报价分开标注。",
     "schema_version": 3,
     "baseline_collected_at": "2026-07-30",
-    "updated_at": "2026-11-23",
+    "updated_at": "2026-12-11",
     "price_only_note": "本文件只存价格快照，币种基础信息（图片/描述/发行量等）在网站渲染时按 id 从 coin_data.json 关联。",
     "collection_scheme": {
       "model": "当前价 + 按采集日期追加历史",
@@ -5639,6 +5639,78 @@
         "condition": "普通单张、好品",
         "type": "market_update",
         "note": "11月22日公开卖盘标价，每张21元；页面显示卖家已发货。非全网最低价，号码、运费和实际结算未核实。"
+      }
+    },
+    {
+      "id": "JB127",
+      "name": "2027年贺岁（丁未）",
+      "issue_year": 2027,
+      "prices": [
+        {
+          "snapshot_date": "2026-12-11",
+          "year": 2026,
+          "type": "provisional",
+          "low": 10.0,
+          "high": 10.0,
+          "mid": 10.0,
+          "currency": "CNY",
+          "condition": "普制单枚",
+          "source_type": "official_face_value",
+          "source": "中国人民银行公告〔2026〕第31号",
+          "source_url": "https://www.pbc.gov.cn/huobijinyinju/147948/147964/2026121118031194065/index.html",
+          "source_date": "2026-12-11",
+          "note": "尚未发行，暂按面额展示，非市场报价。"
+        }
+      ],
+      "current": {
+        "low": 10.0,
+        "high": 10.0,
+        "mid": 10.0,
+        "snapshot_date": "2026-12-11",
+        "year": 2026,
+        "source_type": "official_face_value",
+        "source": "中国人民银行公告〔2026〕第31号",
+        "source_url": "https://www.pbc.gov.cn/huobijinyinju/147948/147964/2026121118031194065/index.html",
+        "source_date": "2026-12-11",
+        "condition": "普制单枚",
+        "type": "provisional",
+        "note": "尚未发行，暂按面额展示，非市场报价。"
+      }
+    },
+    {
+      "id": "JC10",
+      "name": "2027年贺岁（钞）",
+      "issue_year": 2027,
+      "prices": [
+        {
+          "snapshot_date": "2026-12-11",
+          "year": 2026,
+          "type": "provisional",
+          "low": 20.0,
+          "high": 20.0,
+          "mid": 20.0,
+          "currency": "CNY",
+          "condition": "单张",
+          "source_type": "official_face_value",
+          "source": "中国人民银行公告〔2026〕第31号",
+          "source_url": "https://www.pbc.gov.cn/huobijinyinju/147948/147964/2026121118031194065/index.html",
+          "source_date": "2026-12-11",
+          "note": "尚未发行，暂按面额展示，非市场报价。"
+        }
+      ],
+      "current": {
+        "low": 20.0,
+        "high": 20.0,
+        "mid": 20.0,
+        "snapshot_date": "2026-12-11",
+        "year": 2026,
+        "source_type": "official_face_value",
+        "source": "中国人民银行公告〔2026〕第31号",
+        "source_url": "https://www.pbc.gov.cn/huobijinyinju/147948/147964/2026121118031194065/index.html",
+        "source_date": "2026-12-11",
+        "condition": "单张",
+        "type": "provisional",
+        "note": "尚未发行，暂按面额展示，非市场报价。"
       }
     }
   ]

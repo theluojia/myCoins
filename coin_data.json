@@ -2750,5 +2750,39 @@
     "description2": "中华人民共和国国徽，国徽上方刊“中华人民共和国”国名，下方刊年号“2026”字样，辅以中国戏曲乐器图案",
     "description": "中国京剧艺术中丑角形象，局部为彩色图案，辅以装饰化图形，并刊“中国京剧艺术”及面额“5元”字样",
     "shortName": "京剧丑"
+  },
+  {
+    "id": "JB127",
+    "name": "2027年贺岁（丁未）",
+    "sourceUrl": "https://www.pbc.gov.cn/huobijinyinju/147948/147964/2026121118031194065/index.html",
+    "year": 2027,
+    "theme": "生肖三轮",
+    "issuance": 10000,
+    "denomination": "10元",
+    "size": "28mm",
+    "metal": "复合铜合金",
+    "mints": [],
+    "imageUrl": "coins/img/JB127_f.webp",
+    "imageUrl2": "coins/img/JB127_b.webp",
+    "description2": "中华人民共和国国徽，并刊国名、年号",
+    "description": "彩色生肖羊形象，衬以“福”字和祥云图案，并刊“丁未”及面额“10元”字样",
+    "shortName": "羊3"
+  },
+  {
+    "id": "JC10",
+    "name": "2027年贺岁（钞）",
+    "sourceUrl": "https://www.pbc.gov.cn/huobijinyinju/147948/147964/2026121118031194065/index.html",
+    "year": 2027,
+    "theme": "生肖纪念钞",
+    "issuance": 10000,
+    "denomination": "20元",
+    "size": "145mm×70mm",
+    "metal": "塑料钞",
+    "mints": [],
+    "imageUrl": "coins/img/JC10_f.webp",
+    "imageUrl2": "coins/img/JC10_b.webp",
+    "description": "羊的造型图案，上方为中华人民共和国国徽、“中国人民银行”、篆书“羊”字印章，下方依次为光彩光变面额数字“20”与汉字“贰拾圆”、动感全息图案、透明视窗、盲文面额标记和冠字号码",
+    "description2": "儿童手持“福”字和压岁钱的图案，辅以阿以旺民居装饰图案，上方为面额数字“20”、汉语拼音字母“YUAN”，下方为花卉与动感全息图案、年号、行长章、面额数字“20”、“中国人民银行”汉语拼音和蒙、藏、维、壮四种民族文字的“中国人民银行 贰拾圆”字样",
+    "shortName": "羊钞"
   }
 ]
